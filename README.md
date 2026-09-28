@@ -63,4 +63,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/veerct101/LeetCode-Solution/tree/master/1781-sum-of-beauty-of-all-substrings) |
+## Math
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/veerct101/LeetCode-Solution/tree/master/0050-powx-n) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/veerct101/LeetCode-Solution/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
