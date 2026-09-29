@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0078-subsets](https://github.com/veerct101/LeetCode-Solution/tree/master/0078-subsets) |
 | [0410-split-array-largest-sum](https://github.com/veerct101/LeetCode-Solution/tree/master/0410-split-array-largest-sum) |
 | [1539-kth-missing-positive-number](https://github.com/veerct101/LeetCode-Solution/tree/master/1539-kth-missing-positive-number) |
 | [1710-maximum-units-on-a-truck](https://github.com/veerct101/LeetCode-Solution/tree/master/1710-maximum-units-on-a-truck) |
@@ -104,4 +105,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/veerct101/LeetCode-Solution/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/veerct101/LeetCode-Solution/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/veerct101/LeetCode-Solution/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
