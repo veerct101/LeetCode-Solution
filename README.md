@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/veerct101/LeetCode-Solution/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1539-kth-missing-positive-number](https://github.com/veerct101/LeetCode-Solution/tree/master/1539-kth-missing-positive-number) |
 | [1710-maximum-units-on-a-truck](https://github.com/veerct101/LeetCode-Solution/tree/master/1710-maximum-units-on-a-truck) |
+| [2049-count-nodes-with-the-highest-score](https://github.com/veerct101/LeetCode-Solution/tree/master/2049-count-nodes-with-the-highest-score) |
 | [2402-meeting-rooms-iii](https://github.com/veerct101/LeetCode-Solution/tree/master/2402-meeting-rooms-iii) |
 ## Binary Search
 |  |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/veerct101/LeetCode-Solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [2049-count-nodes-with-the-highest-score](https://github.com/veerct101/LeetCode-Solution/tree/master/2049-count-nodes-with-the-highest-score) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/veerct101/LeetCode-Solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [2049-count-nodes-with-the-highest-score](https://github.com/veerct101/LeetCode-Solution/tree/master/2049-count-nodes-with-the-highest-score) |
 ## Backtracking
 |  |
 | ------- |
@@ -136,4 +139,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2402-meeting-rooms-iii](https://github.com/veerct101/LeetCode-Solution/tree/master/2402-meeting-rooms-iii) |
+## Depth-First Search
+|  |
+| ------- |
+| [2049-count-nodes-with-the-highest-score](https://github.com/veerct101/LeetCode-Solution/tree/master/2049-count-nodes-with-the-highest-score) |
+## DP on Trees
+|  |
+| ------- |
+| [2049-count-nodes-with-the-highest-score](https://github.com/veerct101/LeetCode-Solution/tree/master/2049-count-nodes-with-the-highest-score) |
 <!---LeetCode Topics End-->
