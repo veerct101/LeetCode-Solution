@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1539-kth-missing-positive-number](https://github.com/veerct101/LeetCode-Solution/tree/master/1539-kth-missing-positive-number) |
 | [1710-maximum-units-on-a-truck](https://github.com/veerct101/LeetCode-Solution/tree/master/1710-maximum-units-on-a-truck) |
 | [2049-count-nodes-with-the-highest-score](https://github.com/veerct101/LeetCode-Solution/tree/master/2049-count-nodes-with-the-highest-score) |
+| [2368-reachable-nodes-with-restrictions](https://github.com/veerct101/LeetCode-Solution/tree/master/2368-reachable-nodes-with-restrictions) |
 | [2402-meeting-rooms-iii](https://github.com/veerct101/LeetCode-Solution/tree/master/2402-meeting-rooms-iii) |
 ## Binary Search
 |  |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/veerct101/LeetCode-Solution/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/veerct101/LeetCode-Solution/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [2368-reachable-nodes-with-restrictions](https://github.com/veerct101/LeetCode-Solution/tree/master/2368-reachable-nodes-with-restrictions) |
 | [2402-meeting-rooms-iii](https://github.com/veerct101/LeetCode-Solution/tree/master/2402-meeting-rooms-iii) |
 ## Sliding Window
 |  |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/veerct101/LeetCode-Solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [2049-count-nodes-with-the-highest-score](https://github.com/veerct101/LeetCode-Solution/tree/master/2049-count-nodes-with-the-highest-score) |
+| [2368-reachable-nodes-with-restrictions](https://github.com/veerct101/LeetCode-Solution/tree/master/2368-reachable-nodes-with-restrictions) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -143,8 +146,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2049-count-nodes-with-the-highest-score](https://github.com/veerct101/LeetCode-Solution/tree/master/2049-count-nodes-with-the-highest-score) |
+| [2368-reachable-nodes-with-restrictions](https://github.com/veerct101/LeetCode-Solution/tree/master/2368-reachable-nodes-with-restrictions) |
 ## DP on Trees
 |  |
 | ------- |
 | [2049-count-nodes-with-the-highest-score](https://github.com/veerct101/LeetCode-Solution/tree/master/2049-count-nodes-with-the-highest-score) |
+## Breadth-First Search
+|  |
+| ------- |
+| [2368-reachable-nodes-with-restrictions](https://github.com/veerct101/LeetCode-Solution/tree/master/2368-reachable-nodes-with-restrictions) |
+## Union-Find
+|  |
+| ------- |
+| [2368-reachable-nodes-with-restrictions](https://github.com/veerct101/LeetCode-Solution/tree/master/2368-reachable-nodes-with-restrictions) |
+## Graph Theory
+|  |
+| ------- |
+| [2368-reachable-nodes-with-restrictions](https://github.com/veerct101/LeetCode-Solution/tree/master/2368-reachable-nodes-with-restrictions) |
 <!---LeetCode Topics End-->
