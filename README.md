@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/veerct101/LeetCode-Solution/tree/master/0078-subsets) |
 | [0137-single-number-ii](https://github.com/veerct101/LeetCode-Solution/tree/master/0137-single-number-ii) |
 | [0410-split-array-largest-sum](https://github.com/veerct101/LeetCode-Solution/tree/master/0410-split-array-largest-sum) |
+| [0997-find-the-town-judge](https://github.com/veerct101/LeetCode-Solution/tree/master/0997-find-the-town-judge) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/veerct101/LeetCode-Solution/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/veerct101/LeetCode-Solution/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1539-kth-missing-positive-number](https://github.com/veerct101/LeetCode-Solution/tree/master/1539-kth-missing-positive-number) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0997-find-the-town-judge](https://github.com/veerct101/LeetCode-Solution/tree/master/0997-find-the-town-judge) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/veerct101/LeetCode-Solution/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/veerct101/LeetCode-Solution/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/veerct101/LeetCode-Solution/tree/master/1781-sum-of-beauty-of-all-substrings) |
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0997-find-the-town-judge](https://github.com/veerct101/LeetCode-Solution/tree/master/0997-find-the-town-judge) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/veerct101/LeetCode-Solution/tree/master/2368-reachable-nodes-with-restrictions) |
 ## Bitmask
 |  |
