@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/veerct101/LeetCode-Solution/tree/master/0410-split-array-largest-sum) |
+| [0668-kth-smallest-number-in-multiplication-table](https://github.com/veerct101/LeetCode-Solution/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/veerct101/LeetCode-Solution/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1539-kth-missing-positive-number](https://github.com/veerct101/LeetCode-Solution/tree/master/1539-kth-missing-positive-number) |
 ## Dynamic Programming
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/veerct101/LeetCode-Solution/tree/master/0050-powx-n) |
+| [0668-kth-smallest-number-in-multiplication-table](https://github.com/veerct101/LeetCode-Solution/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [1922-count-good-numbers](https://github.com/veerct101/LeetCode-Solution/tree/master/1922-count-good-numbers) |
 ## Recursion
 |  |
