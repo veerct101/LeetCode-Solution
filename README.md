@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/veerct101/LeetCode-Solution/tree/master/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/veerct101/LeetCode-Solution/tree/master/0128-longest-consecutive-sequence) |
 | [0137-single-number-ii](https://github.com/veerct101/LeetCode-Solution/tree/master/0137-single-number-ii) |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/veerct101/LeetCode-Solution/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0410-split-array-largest-sum](https://github.com/veerct101/LeetCode-Solution/tree/master/0410-split-array-largest-sum) |
 | [0997-find-the-town-judge](https://github.com/veerct101/LeetCode-Solution/tree/master/0997-find-the-town-judge) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/veerct101/LeetCode-Solution/tree/master/1255-maximum-score-words-formed-by-letters) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/veerct101/LeetCode-Solution/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0410-split-array-largest-sum](https://github.com/veerct101/LeetCode-Solution/tree/master/0410-split-array-largest-sum) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/veerct101/LeetCode-Solution/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/veerct101/LeetCode-Solution/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/veerct101/LeetCode-Solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/veerct101/LeetCode-Solution/tree/master/0315-count-of-smaller-numbers-after-self) |
 ## Tree
 |  |
 | ------- |
@@ -196,4 +199,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/veerct101/LeetCode-Solution/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/veerct101/LeetCode-Solution/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Segment Tree
+|  |
+| ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/veerct101/LeetCode-Solution/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Merge Sort
+|  |
+| ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/veerct101/LeetCode-Solution/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Ordered Set
+|  |
+| ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/veerct101/LeetCode-Solution/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Treap
+|  |
+| ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/veerct101/LeetCode-Solution/tree/master/0315-count-of-smaller-numbers-after-self) |
 <!---LeetCode Topics End-->
