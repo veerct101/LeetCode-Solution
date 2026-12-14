@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1539-kth-missing-positive-number](https://github.com/veerct101/LeetCode-Solution/tree/master/1539-kth-missing-positive-number) |
 | [1710-maximum-units-on-a-truck](https://github.com/veerct101/LeetCode-Solution/tree/master/1710-maximum-units-on-a-truck) |
 | [2049-count-nodes-with-the-highest-score](https://github.com/veerct101/LeetCode-Solution/tree/master/2049-count-nodes-with-the-highest-score) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/veerct101/LeetCode-Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/veerct101/LeetCode-Solution/tree/master/2368-reachable-nodes-with-restrictions) |
 | [2402-meeting-rooms-iii](https://github.com/veerct101/LeetCode-Solution/tree/master/2402-meeting-rooms-iii) |
 | [4107-count-valid-suffix-sorts-i](https://github.com/veerct101/LeetCode-Solution/tree/master/4107-count-valid-suffix-sorts-i) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0241-different-ways-to-add-parentheses](https://github.com/veerct101/LeetCode-Solution/tree/master/0241-different-ways-to-add-parentheses) |
 | [0410-split-array-largest-sum](https://github.com/veerct101/LeetCode-Solution/tree/master/0410-split-array-largest-sum) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/veerct101/LeetCode-Solution/tree/master/1255-maximum-score-words-formed-by-letters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/veerct101/LeetCode-Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Greedy
 |  |
 | ------- |
@@ -208,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/veerct101/LeetCode-Solution/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/veerct101/LeetCode-Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Binary Indexed Tree
 |  |
 | ------- |
