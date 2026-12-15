@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/veerct101/LeetCode-Solution/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1539-kth-missing-positive-number](https://github.com/veerct101/LeetCode-Solution/tree/master/1539-kth-missing-positive-number) |
 | [1710-maximum-units-on-a-truck](https://github.com/veerct101/LeetCode-Solution/tree/master/1710-maximum-units-on-a-truck) |
+| [1992-find-all-groups-of-farmland](https://github.com/veerct101/LeetCode-Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2049-count-nodes-with-the-highest-score](https://github.com/veerct101/LeetCode-Solution/tree/master/2049-count-nodes-with-the-highest-score) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/veerct101/LeetCode-Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/veerct101/LeetCode-Solution/tree/master/2368-reachable-nodes-with-restrictions) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/veerct101/LeetCode-Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2049-count-nodes-with-the-highest-score](https://github.com/veerct101/LeetCode-Solution/tree/master/2049-count-nodes-with-the-highest-score) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/veerct101/LeetCode-Solution/tree/master/2368-reachable-nodes-with-restrictions) |
 ## DP on Trees
@@ -187,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/veerct101/LeetCode-Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/veerct101/LeetCode-Solution/tree/master/2368-reachable-nodes-with-restrictions) |
 ## Union-Find
 |  |
@@ -210,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/veerct101/LeetCode-Solution/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/veerct101/LeetCode-Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/veerct101/LeetCode-Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Binary Indexed Tree
 |  |
