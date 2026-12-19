@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/veerct101/LeetCode-Solution/tree/master/0119-pascals-triangle-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/veerct101/LeetCode-Solution/tree/master/0128-longest-consecutive-sequence) |
 | [0137-single-number-ii](https://github.com/veerct101/LeetCode-Solution/tree/master/0137-single-number-ii) |
+| [0204-count-primes](https://github.com/veerct101/LeetCode-Solution/tree/master/0204-count-primes) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/veerct101/LeetCode-Solution/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0410-split-array-largest-sum](https://github.com/veerct101/LeetCode-Solution/tree/master/0410-split-array-largest-sum) |
 | [0997-find-the-town-judge](https://github.com/veerct101/LeetCode-Solution/tree/master/0997-find-the-town-judge) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/veerct101/LeetCode-Solution/tree/master/0050-powx-n) |
+| [0204-count-primes](https://github.com/veerct101/LeetCode-Solution/tree/master/0204-count-primes) |
 | [0241-different-ways-to-add-parentheses](https://github.com/veerct101/LeetCode-Solution/tree/master/0241-different-ways-to-add-parentheses) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/veerct101/LeetCode-Solution/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [1922-count-good-numbers](https://github.com/veerct101/LeetCode-Solution/tree/master/1922-count-good-numbers) |
@@ -251,4 +253,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/veerct101/LeetCode-Solution/tree/master/0241-different-ways-to-add-parentheses) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/veerct101/LeetCode-Solution/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/veerct101/LeetCode-Solution/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/veerct101/LeetCode-Solution/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/veerct101/LeetCode-Solution/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/veerct101/LeetCode-Solution/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
