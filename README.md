@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/veerct101/LeetCode-Solution/tree/master/0051-n-queens) |
+| [0054-spiral-matrix](https://github.com/veerct101/LeetCode-Solution/tree/master/0054-spiral-matrix) |
 | [0078-subsets](https://github.com/veerct101/LeetCode-Solution/tree/master/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/veerct101/LeetCode-Solution/tree/master/0128-longest-consecutive-sequence) |
 | [0137-single-number-ii](https://github.com/veerct101/LeetCode-Solution/tree/master/0137-single-number-ii) |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/veerct101/LeetCode-Solution/tree/master/0054-spiral-matrix) |
 | [2402-meeting-rooms-iii](https://github.com/veerct101/LeetCode-Solution/tree/master/2402-meeting-rooms-iii) |
 ## Depth-First Search
 |  |
@@ -217,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/veerct101/LeetCode-Solution/tree/master/0054-spiral-matrix) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/veerct101/LeetCode-Solution/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1992-find-all-groups-of-farmland](https://github.com/veerct101/LeetCode-Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/veerct101/LeetCode-Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
