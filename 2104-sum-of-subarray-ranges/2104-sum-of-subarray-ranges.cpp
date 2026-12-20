@@ -10,7 +10,7 @@ public:
             if (s.empty())
                 s.push(i);
             else {
-                while (!s.empty() && v[s.top()] <= v[i]) {
+                while (!s.empty() && v[s.top()] < v[i]) {
                     s.pop();
                 }
                 if (!s.empty())
@@ -24,7 +24,7 @@ public:
             if (s.empty())
                 s.push(i);
             else {
-                while (!s.empty() && v[s.top()] < v[i]) {
+                while (!s.empty() && v[s.top()] <= v[i]) {
                     s.pop();
                 }
                 if (!s.empty())
@@ -38,7 +38,7 @@ public:
             if (s.empty())
                 s.push(i);
             else {
-                while (!s.empty() && v[s.top()] > v[i]) {
+                while (!s.empty() && v[s.top()] >= v[i]) {
                     s.pop();
                 }
                 if (!s.empty())
@@ -52,7 +52,7 @@ public:
             if (s.empty())
                 s.push(i);
             else {
-                while (!s.empty() && v[s.top()] >= v[i]) {
+                while (!s.empty() && v[s.top()] > v[i]) {
                     s.pop();
                 }
                 if (!s.empty())
