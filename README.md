@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/veerct101/LeetCode-Solution/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/veerct101/LeetCode-Solution/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/veerct101/LeetCode-Solution/tree/master/0054-spiral-matrix) |
 | [0078-subsets](https://github.com/veerct101/LeetCode-Solution/tree/master/0078-subsets) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/veerct101/LeetCode-Solution/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/veerct101/LeetCode-Solution/tree/master/0050-powx-n) |
 | [0204-count-primes](https://github.com/veerct101/LeetCode-Solution/tree/master/0204-count-primes) |
 | [0241-different-ways-to-add-parentheses](https://github.com/veerct101/LeetCode-Solution/tree/master/0241-different-ways-to-add-parentheses) |
@@ -240,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/veerct101/LeetCode-Solution/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/veerct101/LeetCode-Solution/tree/master/0054-spiral-matrix) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/veerct101/LeetCode-Solution/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1992-find-all-groups-of-farmland](https://github.com/veerct101/LeetCode-Solution/tree/master/1992-find-all-groups-of-farmland) |
