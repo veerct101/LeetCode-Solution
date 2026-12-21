@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/veerct101/LeetCode-Solution/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/veerct101/LeetCode-Solution/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/veerct101/LeetCode-Solution/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/veerct101/LeetCode-Solution/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/veerct101/LeetCode-Solution/tree/master/0078-subsets) |
 | [0118-pascals-triangle](https://github.com/veerct101/LeetCode-Solution/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/veerct101/LeetCode-Solution/tree/master/0119-pascals-triangle-ii) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/veerct101/LeetCode-Solution/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/veerct101/LeetCode-Solution/tree/master/0128-longest-consecutive-sequence) |
 | [0451-sort-characters-by-frequency](https://github.com/veerct101/LeetCode-Solution/tree/master/0451-sort-characters-by-frequency) |
 | [0997-find-the-town-judge](https://github.com/veerct101/LeetCode-Solution/tree/master/0997-find-the-town-judge) |
@@ -244,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/veerct101/LeetCode-Solution/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/veerct101/LeetCode-Solution/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/veerct101/LeetCode-Solution/tree/master/0073-set-matrix-zeroes) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/veerct101/LeetCode-Solution/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1992-find-all-groups-of-farmland](https://github.com/veerct101/LeetCode-Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/veerct101/LeetCode-Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
