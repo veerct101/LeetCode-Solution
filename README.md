@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/veerct101/LeetCode-Solution/tree/master/0050-powx-n) |
 | [0204-count-primes](https://github.com/veerct101/LeetCode-Solution/tree/master/0204-count-primes) |
 | [0241-different-ways-to-add-parentheses](https://github.com/veerct101/LeetCode-Solution/tree/master/0241-different-ways-to-add-parentheses) |
+| [0319-bulb-switcher](https://github.com/veerct101/LeetCode-Solution/tree/master/0319-bulb-switcher) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/veerct101/LeetCode-Solution/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [1922-count-good-numbers](https://github.com/veerct101/LeetCode-Solution/tree/master/1922-count-good-numbers) |
 ## Recursion
@@ -310,4 +311,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/veerct101/LeetCode-Solution/tree/master/0451-sort-characters-by-frequency) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/veerct101/LeetCode-Solution/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
