@@ -17,12 +17,11 @@ public:
         vector<int>v3;
         for(auto a : vp)
             {
-                if(a.second==1)
+                if(a.second%2==1)
                 {
                     v3.push_back(a.first);
                 }
             }
-        sort(v3.begin(),v3.end());
         return v3;
     }
 };
