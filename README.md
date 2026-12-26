@@ -319,4 +319,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/veerct101/LeetCode-Solution/tree/master/0319-bulb-switcher) |
+## Database
+|  |
+| ------- |
+| [1045-customers-who-bought-all-products](https://github.com/veerct101/LeetCode-Solution/tree/master/1045-customers-who-bought-all-products) |
 <!---LeetCode Topics End-->
