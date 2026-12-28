@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2402-meeting-rooms-iii](https://github.com/veerct101/LeetCode-Solution/tree/master/2402-meeting-rooms-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/veerct101/LeetCode-Solution/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/veerct101/LeetCode-Solution/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/veerct101/LeetCode-Solution/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4107-count-valid-suffix-sorts-i](https://github.com/veerct101/LeetCode-Solution/tree/master/4107-count-valid-suffix-sorts-i) |
 ## Binary Search
 |  |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/veerct101/LeetCode-Solution/tree/master/0410-split-array-largest-sum) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/veerct101/LeetCode-Solution/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/veerct101/LeetCode-Solution/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## String
 |  |
 | ------- |
