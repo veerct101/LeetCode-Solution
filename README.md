@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/veerct101/LeetCode-Solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/veerct101/LeetCode-Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2049-count-nodes-with-the-highest-score](https://github.com/veerct101/LeetCode-Solution/tree/master/2049-count-nodes-with-the-highest-score) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/veerct101/LeetCode-Solution/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/veerct101/LeetCode-Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2104-sum-of-subarray-ranges](https://github.com/veerct101/LeetCode-Solution/tree/master/2104-sum-of-subarray-ranges) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/veerct101/LeetCode-Solution/tree/master/2368-reachable-nodes-with-restrictions) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/veerct101/LeetCode-Solution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/veerct101/LeetCode-Solution/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/veerct101/LeetCode-Solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/veerct101/LeetCode-Solution/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/veerct101/LeetCode-Solution/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/veerct101/LeetCode-Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/veerct101/LeetCode-Solution/tree/master/4106-find-mismatched-segments-between-two-strings) |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1255-maximum-score-words-formed-by-letters](https://github.com/veerct101/LeetCode-Solution/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/veerct101/LeetCode-Solution/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/veerct101/LeetCode-Solution/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/veerct101/LeetCode-Solution/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/veerct101/LeetCode-Solution/tree/master/2368-reachable-nodes-with-restrictions) |
 | [2402-meeting-rooms-iii](https://github.com/veerct101/LeetCode-Solution/tree/master/2402-meeting-rooms-iii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/veerct101/LeetCode-Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -143,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/veerct101/LeetCode-Solution/tree/master/0451-sort-characters-by-frequency) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/veerct101/LeetCode-Solution/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/veerct101/LeetCode-Solution/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/veerct101/LeetCode-Solution/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/veerct101/LeetCode-Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4107-count-valid-suffix-sorts-i](https://github.com/veerct101/LeetCode-Solution/tree/master/4107-count-valid-suffix-sorts-i) |
 ## Math
