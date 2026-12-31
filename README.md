@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/veerct101/LeetCode-Solution/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/veerct101/LeetCode-Solution/tree/master/0018-4sum) |
 | [0048-rotate-image](https://github.com/veerct101/LeetCode-Solution/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/veerct101/LeetCode-Solution/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/veerct101/LeetCode-Solution/tree/master/0054-spiral-matrix) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/veerct101/LeetCode-Solution/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/veerct101/LeetCode-Solution/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/veerct101/LeetCode-Solution/tree/master/0018-4sum) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/veerct101/LeetCode-Solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Manacher
 |  |
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/veerct101/LeetCode-Solution/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/veerct101/LeetCode-Solution/tree/master/0018-4sum) |
 | [0451-sort-characters-by-frequency](https://github.com/veerct101/LeetCode-Solution/tree/master/0451-sort-characters-by-frequency) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/veerct101/LeetCode-Solution/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/veerct101/LeetCode-Solution/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
