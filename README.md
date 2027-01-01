@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/veerct101/LeetCode-Solution/tree/master/0278-first-bad-version) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/veerct101/LeetCode-Solution/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0410-split-array-largest-sum](https://github.com/veerct101/LeetCode-Solution/tree/master/0410-split-array-largest-sum) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/veerct101/LeetCode-Solution/tree/master/0668-kth-smallest-number-in-multiplication-table) |
@@ -333,4 +334,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1045-customers-who-bought-all-products](https://github.com/veerct101/LeetCode-Solution/tree/master/1045-customers-who-bought-all-products) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/veerct101/LeetCode-Solution/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
