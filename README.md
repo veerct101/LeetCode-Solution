@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/veerct101/LeetCode-Solution/tree/master/0018-4sum) |
 | [0048-rotate-image](https://github.com/veerct101/LeetCode-Solution/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/veerct101/LeetCode-Solution/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/veerct101/LeetCode-Solution/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/veerct101/LeetCode-Solution/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/veerct101/LeetCode-Solution/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/veerct101/LeetCode-Solution/tree/master/0078-subsets) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/veerct101/LeetCode-Solution/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/veerct101/LeetCode-Solution/tree/master/0022-generate-parentheses) |
+| [0053-maximum-subarray](https://github.com/veerct101/LeetCode-Solution/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/veerct101/LeetCode-Solution/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/veerct101/LeetCode-Solution/tree/master/0119-pascals-triangle-ii) |
 | [0241-different-ways-to-add-parentheses](https://github.com/veerct101/LeetCode-Solution/tree/master/0241-different-ways-to-add-parentheses) |
@@ -188,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/veerct101/LeetCode-Solution/tree/master/0053-maximum-subarray) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/veerct101/LeetCode-Solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/veerct101/LeetCode-Solution/tree/master/0315-count-of-smaller-numbers-after-self) |
 ## Tree
