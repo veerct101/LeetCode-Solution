@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/veerct101/LeetCode-Solution/tree/master/0128-longest-consecutive-sequence) |
 | [0137-single-number-ii](https://github.com/veerct101/LeetCode-Solution/tree/master/0137-single-number-ii) |
 | [0204-count-primes](https://github.com/veerct101/LeetCode-Solution/tree/master/0204-count-primes) |
+| [0229-majority-element-ii](https://github.com/veerct101/LeetCode-Solution/tree/master/0229-majority-element-ii) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/veerct101/LeetCode-Solution/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0410-split-array-largest-sum](https://github.com/veerct101/LeetCode-Solution/tree/master/0410-split-array-largest-sum) |
 | [0997-find-the-town-judge](https://github.com/veerct101/LeetCode-Solution/tree/master/0997-find-the-town-judge) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/veerct101/LeetCode-Solution/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/veerct101/LeetCode-Solution/tree/master/0128-longest-consecutive-sequence) |
+| [0229-majority-element-ii](https://github.com/veerct101/LeetCode-Solution/tree/master/0229-majority-element-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/veerct101/LeetCode-Solution/tree/master/0451-sort-characters-by-frequency) |
 | [0997-find-the-town-judge](https://github.com/veerct101/LeetCode-Solution/tree/master/0997-find-the-town-judge) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/veerct101/LeetCode-Solution/tree/master/1255-maximum-score-words-formed-by-letters) |
@@ -152,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/veerct101/LeetCode-Solution/tree/master/0229-majority-element-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/veerct101/LeetCode-Solution/tree/master/0451-sort-characters-by-frequency) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/veerct101/LeetCode-Solution/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/veerct101/LeetCode-Solution/tree/master/1781-sum-of-beauty-of-all-substrings) |
@@ -179,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/veerct101/LeetCode-Solution/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/veerct101/LeetCode-Solution/tree/master/0018-4sum) |
+| [0229-majority-element-ii](https://github.com/veerct101/LeetCode-Solution/tree/master/0229-majority-element-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/veerct101/LeetCode-Solution/tree/master/0451-sort-characters-by-frequency) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/veerct101/LeetCode-Solution/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/veerct101/LeetCode-Solution/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
@@ -345,4 +349,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/veerct101/LeetCode-Solution/tree/master/0278-first-bad-version) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/veerct101/LeetCode-Solution/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
