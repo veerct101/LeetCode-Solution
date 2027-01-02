@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2104-sum-of-subarray-ranges](https://github.com/veerct101/LeetCode-Solution/tree/master/2104-sum-of-subarray-ranges) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/veerct101/LeetCode-Solution/tree/master/2368-reachable-nodes-with-restrictions) |
 | [2402-meeting-rooms-iii](https://github.com/veerct101/LeetCode-Solution/tree/master/2402-meeting-rooms-iii) |
+| [2965-find-missing-and-repeated-values](https://github.com/veerct101/LeetCode-Solution/tree/master/2965-find-missing-and-repeated-values) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/veerct101/LeetCode-Solution/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/veerct101/LeetCode-Solution/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/veerct101/LeetCode-Solution/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2053-kth-distinct-string-in-an-array](https://github.com/veerct101/LeetCode-Solution/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/veerct101/LeetCode-Solution/tree/master/2368-reachable-nodes-with-restrictions) |
 | [2402-meeting-rooms-iii](https://github.com/veerct101/LeetCode-Solution/tree/master/2402-meeting-rooms-iii) |
+| [2965-find-missing-and-repeated-values](https://github.com/veerct101/LeetCode-Solution/tree/master/2965-find-missing-and-repeated-values) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/veerct101/LeetCode-Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/veerct101/LeetCode-Solution/tree/master/3842-toggle-light-bulbs) |
 | [4107-count-valid-suffix-sorts-i](https://github.com/veerct101/LeetCode-Solution/tree/master/4107-count-valid-suffix-sorts-i) |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/veerct101/LeetCode-Solution/tree/master/0319-bulb-switcher) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/veerct101/LeetCode-Solution/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [1922-count-good-numbers](https://github.com/veerct101/LeetCode-Solution/tree/master/1922-count-good-numbers) |
+| [2965-find-missing-and-repeated-values](https://github.com/veerct101/LeetCode-Solution/tree/master/2965-find-missing-and-repeated-values) |
 ## Recursion
 |  |
 | ------- |
@@ -285,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/veerct101/LeetCode-Solution/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1992-find-all-groups-of-farmland](https://github.com/veerct101/LeetCode-Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/veerct101/LeetCode-Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2965-find-missing-and-repeated-values](https://github.com/veerct101/LeetCode-Solution/tree/master/2965-find-missing-and-repeated-values) |
 ## Binary Indexed Tree
 |  |
 | ------- |
